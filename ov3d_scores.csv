@@ -1,0 +1,417 @@
+table_label,table_number,row_label,column_label,value,unit,metric,dataset,protocol,setting,method_key,source_paper_table
+tab:sn200s1,10,OpenMask3D (M3D),AP,15.4,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openmask3d,OpenMask3D T1
+tab:sn200s1,10,OpenMask3D (M3D),AP_50,19.9,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openmask3d,OpenMask3D T1
+tab:sn200s1,10,OpenMask3D (M3D),AP_25,23.1,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openmask3d,OpenMask3D T1
+tab:sn200s1,10,OpenMask3D (M3D),hd,17.1,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openmask3d,OpenMask3D T1
+tab:sn200s1,10,OpenMask3D (M3D),cm,14.1,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openmask3d,OpenMask3D T1
+tab:sn200s1,10,OpenMask3D (M3D),tl,14.9,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openmask3d,OpenMask3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),AP,21.9,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openyolo3d,Details Matter T1
+tab:sn200s1,10,Open-YOLO3D (M3D),AP_50,28.3,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openyolo3d,Details Matter T1
+tab:sn200s1,10,Open-YOLO3D (M3D),AP_25,31.7,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openyolo3d,Details Matter T1
+tab:sn200s1,10,Open-YOLO3D (M3D),hd,25.6,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openyolo3d,Details Matter T1
+tab:sn200s1,10,Open-YOLO3D (M3D),cm,21.1,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openyolo3d,Details Matter T1
+tab:sn200s1,10,Open-YOLO3D (M3D),tl,18.5,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openyolo3d,Details Matter T1
+tab:sn200s1,10,OpenIns3D (MPM),AP,8.8,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM),AP_50,10.3,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM),AP_25,14.4,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM),hd,16.0,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM),cm,6.5,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM),tl,4.2,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenScene 2D fus. (M3D),AP,11.7,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openscene,OpenMask3D T1
+tab:sn200s1,10,OpenScene 2D fus. (M3D),AP_50,15.2,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openscene,OpenMask3D T1
+tab:sn200s1,10,OpenScene 2D fus. (M3D),AP_25,17.8,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openscene,OpenMask3D T1
+tab:sn200s1,10,OpenScene 2D fus. (M3D),hd,13.4,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openscene,OpenMask3D T1
+tab:sn200s1,10,OpenScene 2D fus. (M3D),cm,11.6,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openscene,OpenMask3D T1
+tab:sn200s1,10,OpenScene 2D fus. (M3D),tl,9.9,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-T1,openscene,OpenMask3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),AP,24.7,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,openyolo3d,Open-YOLO3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),AP_50,31.7,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,openyolo3d,Open-YOLO3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),AP_25,36.2,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,openyolo3d,Open-YOLO3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),hd,27.8,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,openyolo3d,Open-YOLO3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),cm,24.3,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,openyolo3d,Open-YOLO3D T1
+tab:sn200s1,10,Open-YOLO3D (M3D),tl,21.6,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,openyolo3d,Open-YOLO3D T1
+tab:sn200s1,10,Open3DIS (ISB+2D),AP,23.7,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (ISB+2D),AP_50,29.4,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (ISB+2D),AP_25,32.8,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (ISB+2D),hd,27.8,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (ISB+2D),cm,21.2,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (ISB+2D),tl,21.8,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (3D only),AP,18.6,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (3D only),AP_50,23.1,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (3D only),AP_25,27.3,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (3D only),hd,24.7,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (3D only),cm,16.9,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,Open3DIS (3D only),tl,13.3,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-TK,open3dis,Open3DIS T2
+tab:sn200s1,10,OpenIns3D (MPM+RGB-D),AP,15.9,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM+RGB-D),AP_50,20.6,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM+RGB-D),AP_25,23.3,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM+RGB-D),hd,19.2,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM+RGB-D),cm,14.2,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,openins3d,OpenIns3D T11
+tab:sn200s1,10,OpenIns3D (MPM+RGB-D),tl,14.2,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,openins3d,OpenIns3D T11
+tab:sn200s1,10,Mosaic3D (M3D),AP,11.8,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,mosaic3d,Mosaic3D T2
+tab:sn200s1,10,Mosaic3D (M3D),AP_50,16.0,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,mosaic3d,Mosaic3D T2
+tab:sn200s1,10,Mosaic3D (M3D),AP_25,17.8,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,mosaic3d,Mosaic3D T2
+tab:sn200s1,10,Mosaic3D (M3D),hd,21.8,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,mosaic3d,Mosaic3D T2
+tab:sn200s1,10,Mosaic3D (M3D),cm,7.2,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,mosaic3d,Mosaic3D T2
+tab:sn200s1,10,Mosaic3D (M3D),tl,5.4,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,mosaic3d,Mosaic3D T2
+tab:sn200s1,10,RegionPLC (M3D),AP,6.3,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,regionplc,Mosaic3D T2
+tab:sn200s1,10,RegionPLC (M3D),AP_50,8.6,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,regionplc,Mosaic3D T2
+tab:sn200s1,10,RegionPLC (M3D),AP_25,9.7,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,regionplc,Mosaic3D T2
+tab:sn200s1,10,RegionPLC (M3D),hd,15.6,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,regionplc,Mosaic3D T2
+tab:sn200s1,10,RegionPLC (M3D),cm,1.0,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,regionplc,Mosaic3D T2
+tab:sn200s1,10,RegionPLC (M3D),tl,1.7,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-n.r.,regionplc,Mosaic3D T2
+tab:sn200s1,10,"Mask3D (sup., closed)",AP,26.9,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,mask3d,OpenMask3D T1
+tab:sn200s1,10,"Mask3D (sup., closed)",AP_50,36.2,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,mask3d,OpenMask3D T1
+tab:sn200s1,10,"Mask3D (sup., closed)",AP_25,41.4,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,mask3d,OpenMask3D T1
+tab:sn200s1,10,"Mask3D (sup., closed)",hd,39.8,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,mask3d,OpenMask3D T1
+tab:sn200s1,10,"Mask3D (sup., closed)",cm,21.7,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,mask3d,OpenMask3D T1
+tab:sn200s1,10,"Mask3D (sup., closed)",tl,17.9,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,mask3d,OpenMask3D T1
+tab:sn200s1,10,"ISBNet (sup., closed)",AP,24.5,%,AP,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,isbnet,Open3DIS T2
+tab:sn200s1,10,"ISBNet (sup., closed)",AP_50,32.7,%,AP_50,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,isbnet,Open3DIS T2
+tab:sn200s1,10,"ISBNet (sup., closed)",AP_25,37.6,%,AP_25,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,isbnet,Open3DIS T2
+tab:sn200s1,10,"ISBNet (sup., closed)",hd,38.6,%,hd,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,isbnet,Open3DIS T2
+tab:sn200s1,10,"ISBNet (sup., closed)",cm,20.5,%,cm,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,isbnet,Open3DIS T2
+tab:sn200s1,10,"ISBNet (sup., closed)",tl,12.5,%,tl,ScanNet200,Setting P-sup: supervised mask proposer + OV classification,P-sup-closed-ref,isbnet,Open3DIS T2
+tab:sn200s2,11,SAI3D (SAM+sp),AP,12.7,%,AP,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,sai3d,SAI3D T3
+tab:sn200s2,11,SAI3D (SAM+sp),AP_50,18.8,%,AP_50,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,sai3d,SAI3D T3
+tab:sn200s2,11,SAI3D (SAM+sp),AP_25,24.1,%,AP_25,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,sai3d,SAI3D T3
+tab:sn200s2,11,MaskClustering (cons.),AP,12.0,%,AP,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,maskclustering,MaskClustering T2
+tab:sn200s2,11,MaskClustering (cons.),AP_50,23.3,%,AP_50,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,maskclustering,MaskClustering T2
+tab:sn200s2,11,MaskClustering (cons.),AP_25,30.1,%,AP_25,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,maskclustering,MaskClustering T2
+tab:sn200s2,11,OVIR-3D (Detic->3D),AP,13.0,%,AP,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,ovir3d,Open3DIS T2 (adapted; 9.3 AP in MaskClustering T2)
+tab:sn200s2,11,OVIR-3D (Detic->3D),AP_50,24.9,%,AP_50,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,ovir3d,Open3DIS T2 (adapted; 9.3 AP in MaskClustering T2)
+tab:sn200s2,11,OVIR-3D (Detic->3D),AP_25,32.3,%,AP_25,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,ovir3d,Open3DIS T2 (adapted; 9.3 AP in MaskClustering T2)
+tab:sn200s2,11,SAM3D (SAM merge),AP,6.1,%,AP,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,sam3d,Open3DIS T2; Open-YOLO3D T1
+tab:sn200s2,11,SAM3D (SAM merge),AP_50,14.2,%,AP_50,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,sam3d,Open3DIS T2; Open-YOLO3D T1
+tab:sn200s2,11,SAM3D (SAM merge),AP_25,21.3,%,AP_25,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF,sam3d,Open3DIS T2; Open-YOLO3D T1
+tab:sn200s2,11,Open3DIS (2D only)§,AP,18.2,%,AP,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF-TK,open3dis,Open3DIS T2
+tab:sn200s2,11,Open3DIS (2D only)§,AP_50,26.1,%,AP_50,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF-TK,open3dis,Open3DIS T2
+tab:sn200s2,11,Open3DIS (2D only)§,AP_25,31.4,%,AP_25,ScanNet200,Setting P-TF: no 3D mask network (SAM/2D masks),P-TF-TK,open3dis,Open3DIS T2
+tab:sn200s3,12,Open-YOLO3D,AP,39.6,%,AP,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openyolo3d,Open-YOLO3D T5
+tab:sn200s3,12,Open-YOLO3D,hd,43.3,%,hd,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openyolo3d,Open-YOLO3D T5
+tab:sn200s3,12,Open-YOLO3D,cm,36.8,%,cm,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openyolo3d,Open-YOLO3D T5
+tab:sn200s3,12,Open-YOLO3D,tl,38.5,%,tl,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openyolo3d,Open-YOLO3D T5
+tab:sn200s3,12,Open3DIS (pt CLIP),AP,30.9,%,AP,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,open3dis,Open-YOLO3D T5
+tab:sn200s3,12,Open3DIS (pt CLIP),hd,33.1,%,hd,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,open3dis,Open-YOLO3D T5
+tab:sn200s3,12,Open3DIS (pt CLIP),cm,25.1,%,cm,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,open3dis,Open-YOLO3D T5
+tab:sn200s3,12,Open3DIS (pt CLIP),tl,35.4,%,tl,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,open3dis,Open-YOLO3D T5
+tab:sn200s3,12,OpenMask3D,AP,29.1,%,AP,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openmask3d,Open-YOLO3D T5
+tab:sn200s3,12,OpenMask3D,hd,31.1,%,hd,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openmask3d,Open-YOLO3D T5
+tab:sn200s3,12,OpenMask3D,cm,24.0,%,cm,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openmask3d,Open-YOLO3D T5
+tab:sn200s3,12,OpenMask3D,tl,32.9,%,tl,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openmask3d,Open-YOLO3D T5
+tab:sn200s3,12,OpenScene,AP,22.9,%,AP,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openscene,Open-YOLO3D T5
+tab:sn200s3,12,OpenScene,hd,26.2,%,hd,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openscene,Open-YOLO3D T5
+tab:sn200s3,12,OpenScene,cm,22.0,%,cm,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openscene,Open-YOLO3D T5
+tab:sn200s3,12,OpenScene,tl,20.2,%,tl,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,openscene,Open-YOLO3D T5
+tab:sn200s3,12,Mask3D (closed),AP,35.5,%,AP,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,mask3d,Open-YOLO3D T5
+tab:sn200s3,12,Mask3D (closed),hd,55.2,%,hd,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,mask3d,Open-YOLO3D T5
+tab:sn200s3,12,Mask3D (closed),cm,27.2,%,cm,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,mask3d,Open-YOLO3D T5
+tab:sn200s3,12,Mask3D (closed),tl,22.2,%,tl,ScanNet200,"Setting P-oracle: GT (oracle) masks, OV classifier only",P-oracle,mask3d,Open-YOLO3D T5
+tab:maskq,13,Mask3D = OM3D,AP,39.7,%,AP,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,mask3d,MaskClustering T2
+tab:maskq,13,Mask3D = OM3D,AP_50,53.6,%,AP_50,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,mask3d,MaskClustering T2
+tab:maskq,13,Mask3D = OM3D,AP_25,62.5,%,AP_25,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,mask3d,MaskClustering T2
+tab:maskq,13,Open3DIS (3D+SAM),AP,41.5,%,AP,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,open3dis,Open3DIS T16
+tab:maskq,13,Open3DIS (3D+SAM),AP_50,51.6,%,AP_50,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,open3dis,Open3DIS T16
+tab:maskq,13,Open3DIS (3D+SAM),AP_25,56.3,%,AP_25,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,open3dis,Open3DIS T16
+tab:maskq,13,Open3DIS (SAM only),AP,31.5,%,AP,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,open3dis,Open3DIS T16
+tab:maskq,13,Open3DIS (SAM only),AP_50,45.3,%,AP_50,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,open3dis,Open3DIS T16
+tab:maskq,13,Open3DIS (SAM only),AP_25,51.1,%,AP_25,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,open3dis,Open3DIS T16
+tab:maskq,13,MaskClustering,AP,19.2,%,AP,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,maskclustering,MaskClustering T2
+tab:maskq,13,MaskClustering,AP_50,36.6,%,AP_50,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,maskclustering,MaskClustering T2
+tab:maskq,13,MaskClustering,AP_25,51.7,%,AP_25,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,maskclustering,MaskClustering T2
+tab:maskq,13,OVIR-3D,AP,14.4,%,AP,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,ovir3d,MaskClustering T2; Open3DIS T16
+tab:maskq,13,OVIR-3D,AP_50,27.5,%,AP_50,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,ovir3d,MaskClustering T2; Open3DIS T16
+tab:maskq,13,OVIR-3D,AP_25,38.8,%,AP_25,ScanNet200,Class-agnostic mask quality (recall only; not OV),CA,ovir3d,MaskClustering T2; Open3DIS T16
+tab:snpp,15,OpenSplat3D (OV),AP,16.5,%,AP,ScanNet++,(i) 3D OV AP,SN++-OV,opensplat3d,OpenSplat3D T4
+tab:snpp,15,OpenSplat3D (OV),AP_50,29.7,%,AP_50,ScanNet++,(i) 3D OV AP,SN++-OV,opensplat3d,OpenSplat3D T4
+tab:snpp,15,OpenSplat3D (OV),AP_25,39.0,%,AP_25,ScanNet++,(i) 3D OV AP,SN++-OV,opensplat3d,OpenSplat3D T4
+tab:snpp,15,Segment3D+OM3D (OV),AP_50,18.5,%,AP_50,ScanNet++,(i) 3D OV AP,SN++-OV,segment3d,OpenSplat3D T4
+tab:snpp,15,"SGIFormer (sup., closed)",AP,23.9,%,AP,ScanNet++,(i) Closed-set reference,closed-sup,sgiformer,OpenSplat3D T4
+tab:snpp,15,"SGIFormer (sup., closed)",AP_50,37.5,%,AP_50,ScanNet++,(i) Closed-set reference,closed-sup,sgiformer,OpenSplat3D T4
+tab:snpp,15,"SGIFormer (sup., closed)",AP_25,46.6,%,AP_25,ScanNet++,(i) Closed-set reference,closed-sup,sgiformer,OpenSplat3D T4
+tab:snpp,15,"OpenSplat3D (CA, w/ pp)",AP,24.5,%,AP,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,opensplat3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"OpenSplat3D (CA, w/ pp)",AP_50,41.7,%,AP_50,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,opensplat3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"OpenSplat3D (CA, w/ pp)",AP_25,57.1,%,AP_25,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,opensplat3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"Open3DIS (CA, w/ pp)",AP,20.7,%,AP,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,open3dis,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"Open3DIS (CA, w/ pp)",AP_50,38.6,%,AP_50,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,open3dis,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"Open3DIS (CA, w/ pp)",AP_25,47.1,%,AP_25,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,open3dis,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,SAI3D (CA),AP,17.1,%,AP,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,sai3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,SAI3D (CA),AP_50,31.1,%,AP_50,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,sai3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,SAI3D (CA),AP_25,49.5,%,AP_25,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,sai3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"Segment3D (CA, w/ pp)",AP,20.2,%,AP,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,segment3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"Segment3D (CA, w/ pp)",AP_50,30.9,%,AP_50,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,segment3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"Segment3D (CA, w/ pp)",AP_25,42.7,%,AP_25,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,segment3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"SAM3D (CA, w/ pp)",AP,8.4,%,AP,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,sam3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"SAM3D (CA, w/ pp)",AP_50,16.1,%,AP_50,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,sam3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,"SAM3D (CA, w/ pp)",AP_25,30.0,%,AP_25,ScanNet++,(ii) Class-agnostic mask AP w/ pp,SN++-CA-pp,sam3d,OpenSplat3D T3; SAI3D T1
+tab:snpp,15,MaskClustering (CA),AP,27.9,%,AP,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,maskclustering,MaskClustering T1
+tab:snpp,15,MaskClustering (CA),AP_50,42.8,%,AP_50,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,maskclustering,MaskClustering T1
+tab:snpp,15,MaskClustering (CA),AP_25,54.7,%,AP_25,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,maskclustering,MaskClustering T1
+tab:snpp,15,Mask3D = OM3D (CA),AP,22.8,%,AP,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,mask3d,MaskClustering T1
+tab:snpp,15,Mask3D = OM3D (CA),AP_50,33.3,%,AP_50,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,mask3d,MaskClustering T1
+tab:snpp,15,Mask3D = OM3D (CA),AP_25,45.7,%,AP_25,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,mask3d,MaskClustering T1
+tab:snpp,15,OVIR-3D (CA),AP,19.4,%,AP,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,ovir3d,MaskClustering T1
+tab:snpp,15,OVIR-3D (CA),AP_50,34.1,%,AP_50,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,ovir3d,MaskClustering T1
+tab:snpp,15,OVIR-3D (CA),AP_25,46.5,%,AP_25,ScanNet++,(iii) MaskClustering protocol,SN++-MC-CA,ovir3d,MaskClustering T1
+tab:snpp,15,MaskClustering (Sem),AP,7.8,%,AP,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,maskclustering,MaskClustering T1
+tab:snpp,15,MaskClustering (Sem),AP_50,10.7,%,AP_50,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,maskclustering,MaskClustering T1
+tab:snpp,15,MaskClustering (Sem),AP_25,12.1,%,AP_25,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,maskclustering,MaskClustering T1
+tab:snpp,15,OVIR-3D (Sem),AP,3.6,%,AP,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,ovir3d,MaskClustering T1
+tab:snpp,15,OVIR-3D (Sem),AP_50,5.7,%,AP_50,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,ovir3d,MaskClustering T1
+tab:snpp,15,OVIR-3D (Sem),AP_25,7.3,%,AP_25,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,ovir3d,MaskClustering T1
+tab:snpp,15,OpenMask3D (Sem),AP,2.0,%,AP,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,openmask3d,MaskClustering T1
+tab:snpp,15,OpenMask3D (Sem),AP_50,2.7,%,AP_50,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,openmask3d,MaskClustering T1
+tab:snpp,15,OpenMask3D (Sem),AP_25,3.4,%,AP_25,ScanNet++,(iii) MaskClustering protocol,SN++-MC-Sem,openmask3d,MaskClustering T1
+tab:mp3d,16,MaskClustering,AP,11.1,%,AP,Matterport3D,MaskClustering protocol (test set),MP3D-MC,maskclustering,MaskClustering T1
+tab:mp3d,16,MaskClustering,AP_50,21.1,%,AP_50,Matterport3D,MaskClustering protocol (test set),MP3D-MC,maskclustering,MaskClustering T1
+tab:mp3d,16,MaskClustering,AP_25,31.2,%,AP_25,Matterport3D,MaskClustering protocol (test set),MP3D-MC,maskclustering,MaskClustering T1
+tab:mp3d,16,OVIR-3D,AP,6.8,%,AP,Matterport3D,MaskClustering protocol (test set),MP3D-MC,ovir3d,MaskClustering T1
+tab:mp3d,16,OVIR-3D,AP_50,17.5,%,AP_50,Matterport3D,MaskClustering protocol (test set),MP3D-MC,ovir3d,MaskClustering T1
+tab:mp3d,16,OVIR-3D,AP_25,26.4,%,AP_25,Matterport3D,MaskClustering protocol (test set),MP3D-MC,ovir3d,MaskClustering T1
+tab:mp3d,16,OpenMask3D,AP,4.6,%,AP,Matterport3D,MaskClustering protocol (test set),MP3D-MC,openmask3d,MaskClustering T1
+tab:mp3d,16,OpenMask3D,AP_50,8.5,%,AP_50,Matterport3D,MaskClustering protocol (test set),MP3D-MC,openmask3d,MaskClustering T1
+tab:mp3d,16,OpenMask3D,AP_25,13.0,%,AP_25,Matterport3D,MaskClustering protocol (test set),MP3D-MC,openmask3d,MaskClustering T1
+tab:mp3d,16,SAI3D,AP,8.9,%,AP,Matterport3D,SAI3D protocol,MP3D-SAI3D,sai3d,SAI3D T4
+tab:mp3d,16,SAI3D,AP_50,15.3,%,AP_50,Matterport3D,SAI3D protocol,MP3D-SAI3D,sai3d,SAI3D T4
+tab:mp3d,16,SAI3D,AP_25,20.9,%,AP_25,Matterport3D,SAI3D protocol,MP3D-SAI3D,sai3d,SAI3D T4
+tab:mp3d,16,OpenMask3D,AP,7.7,%,AP,Matterport3D,SAI3D protocol,MP3D-SAI3D,openmask3d,SAI3D T4
+tab:mp3d,16,OpenMask3D,AP_50,13.9,%,AP_50,Matterport3D,SAI3D protocol,MP3D-SAI3D,openmask3d,SAI3D T4
+tab:mp3d,16,OpenMask3D,AP_25,20.3,%,AP_25,Matterport3D,SAI3D protocol,MP3D-SAI3D,openmask3d,SAI3D T4
+tab:mp3d,16,Open-YOLO3D,AP,23.7,%,AP,Replica,OV instance seg.,Replica-OV,openyolo3d,Open-YOLO3D T2
+tab:mp3d,16,Open-YOLO3D,AP_50,28.6,%,AP_50,Replica,OV instance seg.,Replica-OV,openyolo3d,Open-YOLO3D T2
+tab:mp3d,16,Open-YOLO3D,AP_25,34.8,%,AP_25,Replica,OV instance seg.,Replica-OV,openyolo3d,Open-YOLO3D T2
+tab:mp3d,16,OpenIns3D (RGB-D),AP,21.1,%,AP,Replica,OV instance seg.,Replica-OV,openins3d,OpenIns3D T12
+tab:mp3d,16,OpenIns3D (RGB-D),AP_50,26.2,%,AP_50,Replica,OV instance seg.,Replica-OV,openins3d,OpenIns3D T12
+tab:mp3d,16,OpenIns3D (RGB-D),AP_25,30.6,%,AP_25,Replica,OV instance seg.,Replica-OV,openins3d,OpenIns3D T12
+tab:mp3d,16,Open3DIS,AP,18.5,%,AP,Replica,OV instance seg.,Replica-OV,open3dis,Open-YOLO3D T2
+tab:mp3d,16,Open3DIS,AP_50,24.5,%,AP_50,Replica,OV instance seg.,Replica-OV,open3dis,Open-YOLO3D T2
+tab:mp3d,16,Open3DIS,AP_25,28.2,%,AP_25,Replica,OV instance seg.,Replica-OV,open3dis,Open-YOLO3D T2
+tab:mp3d,16,OpenMask3D,AP,13.1,%,AP,Replica,OV instance seg.,Replica-OV,openmask3d,Open-YOLO3D T2
+tab:mp3d,16,OpenMask3D,AP_50,18.4,%,AP_50,Replica,OV instance seg.,Replica-OV,openmask3d,Open-YOLO3D T2
+tab:mp3d,16,OpenMask3D,AP_25,24.2,%,AP_25,Replica,OV instance seg.,Replica-OV,openmask3d,Open-YOLO3D T2
+tab:s3dis,14,OpenIns3D,S3DIS 8/4,37.0,%,Novel-class AP50 (S3DIS 8/4),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,openins3d,OpenIns3D T2
+tab:s3dis,14,OpenIns3D,S3DIS 6/6,33.0,%,Novel-class AP50 (S3DIS 6/6),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,openins3d,OpenIns3D T2
+tab:s3dis,14,Open3DIS,S3DIS 8/4,26.3,%,Novel-class AP50 (S3DIS 8/4),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,open3dis,Open3DIS T5
+tab:s3dis,14,Open3DIS,S3DIS 6/6,29.0,%,Novel-class AP50 (S3DIS 6/6),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,open3dis,Open3DIS T5
+tab:s3dis,14,Lowis3D,S3DIS 8/4,13.8,%,Novel-class AP50 (S3DIS 8/4),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,lowis3d,Open3DIS T5
+tab:s3dis,14,Lowis3D,S3DIS 6/6,15.8,%,Novel-class AP50 (S3DIS 6/6),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,lowis3d,Open3DIS T5
+tab:s3dis,14,PLA,S3DIS 8/4,8.6,%,Novel-class AP50 (S3DIS 8/4),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,pla,Open3DIS T5
+tab:s3dis,14,PLA,S3DIS 6/6,9.8,%,Novel-class AP50 (S3DIS 6/6),S3DIS,Base/novel S3DIS; outdoor STPLS3D,B/N,pla,Open3DIS T5
+tab:s3dis,14,OpenIns3D,STPLS3D AP / AP50 / AP25,11.4 / 14.2 / 17.2,%,Outdoor OV instance AP / AP50 / AP25,STPLS3D,Outdoor instance segmentation,outdoor-inst,openins3d,OpenIns3D T5
+tab:s3dis,14,PointCLIPv2,STPLS3D AP / AP50 / AP25,2.1 / 3.1 / 5.2,%,Outdoor OV instance AP / AP50 / AP25,STPLS3D,Outdoor instance segmentation,outdoor-inst,pointclipv2,OpenIns3D T5
+tab:semindoor,17,OpenScene(LSeg),mIoU,54.2,%,mIoU,ScanNet (all),All-class zero-shot semantic,ZS-all,openscene,OpenScene T2
+tab:semindoor,17,OpenScene(LSeg),mAcc,66.6,%,mAcc,ScanNet (all),All-class zero-shot semantic,ZS-all,openscene,OpenScene T2
+tab:semindoor,17,OpenScene(OpenSeg),mIoU,47.5,%,mIoU,ScanNet (all),All-class zero-shot semantic,ZS-all,openscene,OpenScene T2
+tab:semindoor,17,OpenScene(OpenSeg),mAcc,70.7,%,mAcc,ScanNet (all),All-class zero-shot semantic,ZS-all,openscene,OpenScene T2
+tab:semindoor,17,CLIP2Scene,mIoU,25.1,%,mIoU,ScanNet (all),All-class zero-shot semantic,ZS-all,clip2scene,CLIP2Scene T2
+tab:semindoor,17,RegionPLC,mIoU,59.6,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,regionplc,RegionPLC T4
+tab:semindoor,17,RegionPLC,mAcc,77.5,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,regionplc,RegionPLC T4
+tab:semindoor,17,OpenScene-3D,mIoU,57.8,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,openscene,RegionPLC T4
+tab:semindoor,17,OpenScene-3D,mAcc,70.3,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,openscene,RegionPLC T4
+tab:semindoor,17,PLA,mIoU,19.1,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,pla,RegionPLC T4
+tab:semindoor,17,PLA,mAcc,41.5,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,pla,RegionPLC T4
+tab:semindoor,17,Mosaic3D(5-ds),mIoU,68.1,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(5-ds),mAcc,84.4,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(ScanNet only),mIoU,65.0,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(ScanNet only),mAcc,82.5,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,MPEC (SPUNet32),mIoU,66.0,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mpec,MPEC T1
+tab:semindoor,17,MPEC (SPUNet32),mAcc,81.3,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mpec,MPEC T1
+tab:semindoor,17,OV3D,mIoU,64.0,%,mIoU,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,ov3d,Mosaic3D T1
+tab:semindoor,17,OV3D,mAcc,76.3,%,mAcc,ScanNet20 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,ov3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(5-ds),mIoU,15.7,%,mIoU,ScanNet200 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(5-ds),mAcc,28.3,%,mAcc,ScanNet200 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(ScanNet only),mIoU,13.0,%,mIoU,ScanNet200 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(ScanNet only),mAcc,24.5,%,mAcc,ScanNet200 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,RegionPLC,mIoU,9.1,%,mIoU,ScanNet200 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,regionplc,RegionPLC T4
+tab:semindoor,17,RegionPLC,mAcc,17.3,%,mAcc,ScanNet200 (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,regionplc,RegionPLC T4
+tab:semindoor,17,Mosaic3D(5-ds),mIoU,18.0,%,mIoU,ScanNet++ (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(5-ds),mAcc,29.0,%,mAcc,ScanNet++ (†),Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(5-ds),mIoU,13.1,%,mIoU,"Matterport(160,†)",Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:semindoor,17,Mosaic3D(5-ds),mAcc,27.7,%,mAcc,"Matterport(160,†)",Foreground f-mIoU (excl. wall/floor/ceiling),AF-fg,mosaic3d,Mosaic3D T1
+tab:basenovel,18,PLA,SN B15/N4,65.3/68.3/62.4,%,hIoU/mIoU_B/mIoU_N (SN B15/N4),ScanNet,Base/novel open-world semantic,B/N,pla,PLA T2
+tab:basenovel,18,PLA,SN B10/N9,53.1/76.2/40.8,%,hIoU/mIoU_B/mIoU_N (SN B10/N9),ScanNet,Base/novel open-world semantic,B/N,pla,PLA T2
+tab:basenovel,18,RegionPLC,SN B15/N4,69.4/68.2/70.7,%,hIoU/mIoU_B/mIoU_N (SN B15/N4),ScanNet,Base/novel open-world semantic,B/N,regionplc,RegionPLC T2
+tab:basenovel,18,RegionPLC,SN B10/N9,64.3/76.3/55.6,%,hIoU/mIoU_B/mIoU_N (SN B10/N9),ScanNet,Base/novel open-world semantic,B/N,regionplc,RegionPLC T2
+tab:basenovel,18,Fully-sup.,SN B15/N4,73.3/68.4/79.1,%,hIoU/mIoU_B/mIoU_N (SN B15/N4),ScanNet,Base/novel open-world semantic,B/N,,RegionPLC T2
+tab:basenovel,18,Fully-sup.,SN B10/N9,69.9/75.8/64.9,%,hIoU/mIoU_B/mIoU_N (SN B10/N9),ScanNet,Base/novel open-world semantic,B/N,,RegionPLC T2
+tab:outdoor,19,DMA (FC-CLIP),mIoU/hIoU,47.4,%,mIoU,nuScenes,nuSc. (all),nuSc-all,dma,DMA T2
+tab:outdoor,19,DMA (OpenSeg),mIoU/hIoU,45.1,%,mIoU,nuScenes,nuSc. (all),nuSc-all,dma,DMA T2
+tab:outdoor,19,"OpenScene (OpenSeg, ens.)",mIoU/hIoU,42.1,%,mIoU,nuScenes,nuSc. (all),nuSc-all,openscene,OpenScene T2
+tab:outdoor,19,OpenScene (LSeg),mIoU/hIoU,36.7,%,mIoU,nuScenes,nuSc. (all),nuSc-all,openscene,OpenScene T2
+tab:outdoor,19,CLIP2Scene,mIoU/hIoU,20.8,%,mIoU,nuScenes,nuSc. (all),nuSc-all,clip2scene,CLIP2Scene T2
+tab:outdoor,19,AFOV,mIoU/hIoU,47.7,%,mIoU,nuScenes,nuSc. (AF§),nuSc-AF,afov,AFOV T3
+tab:outdoor,19,RegionPLC,mIoU/hIoU,64.4,%,hIoU,nuScenes,nuSc. B12/N3,nuSc-B12/N3,regionplc,RegionPLC T2
+tab:outdoor,19,PLA,mIoU/hIoU,47.7,%,hIoU,nuScenes,nuSc. B12/N3,nuSc-B12/N3,pla,PLA T2
+tab:lerfovs,21,REALM (B4),Mask,92.9†,%,mIoU,LERF-OVS / LERF-mask,LERF-mask,LERF-mask,realm,REALM T1
+tab:lerfovs,21,OpenVoxel (B4),2D-rend.,66.2,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS rendered-2D masks (3 scenes),2D-rend,openvoxel,OpenVoxel T2
+tab:lerfovs,21,OpenVoxel (B4),Mask,87.2,%,mIoU,LERF-OVS / LERF-mask,LERF-mask,LERF-mask,openvoxel,OpenVoxel T3
+tab:lerfovs,21,OpenSplat3D (B3),3D-sel.,59.7,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS 3D object selection (4 scenes),3D-sel,opensplat3d,OpenSplat3D T2
+tab:lerfovs,21,OpenSplat3D (B3),Mask,84.0,%,mIoU,LERF-OVS / LERF-mask,LERF-mask,LERF-mask,opensplat3d,OpenSplat3D T1
+tab:lerfovs,21,CCL-LGS (B3),2D-rend.,65.1,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS rendered-2D masks (3 scenes),2D-rend,ccllgs,OpenVoxel T2
+tab:lerfovs,21,3DVLGS (B3),2D-rend.,64.3,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS rendered-2D masks (3 scenes),2D-rend,vlgs3d,OpenVoxel T2
+tab:lerfovs,21,OpenGaussian (B3),3D-sel.,38.4,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS 3D object selection (4 scenes),3D-sel,opengaussian,OpenSplat3D T2
+tab:lerfovs,21,GaussianGrp. (B3),2D-rend.,48.8,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS rendered-2D masks (3 scenes),2D-rend,gaussiangrouping,OpenVoxel T2
+tab:lerfovs,21,GaussianGrp. (B3),Mask,72.8*,%,mIoU,LERF-OVS / LERF-mask,LERF-mask,LERF-mask,gaussiangrouping,Gaussian Grouping T3 (as reported there)
+tab:lerfovs,21,LEGaussians (B3),3D-sel.,16.2,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS 3D object selection (4 scenes),3D-sel,legaussians,OpenSplat3D T2
+tab:lerfovs,21,LEGaussians (B3),2D-rend.,49.0,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS rendered-2D masks (3 scenes),2D-rend,legaussians,OpenVoxel T2
+tab:lerfovs,21,LangSplat (B3),3D-sel.,9.7,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS 3D object selection (4 scenes),3D-sel,langsplat,OpenSplat3D T2
+tab:lerfovs,21,LangSplat (B3),2D-rend.,53.7,%,mIoU,LERF-OVS / LERF-mask,LERF-OVS rendered-2D masks (3 scenes),2D-rend,langsplat,OpenVoxel T2
+tab:lerfovs,21,LangSplat (B3),Mask,57.6*,%,mIoU,LERF-OVS / LERF-mask,LERF-mask,LERF-mask,langsplat,Gaussian Grouping T3 (as reported there)
+tab:lerfovs,21,LERF (B3),Mask,37.2*,%,mIoU,LERF-OVS / LERF-mask,LERF-mask,LERF-mask,lerf,Gaussian Grouping T3 (as reported there)
+tab:gs3d,20,OpenNeRF,Replica,20.4,%,3D-point mIoU,Replica,NeRF 3D-point mIoU,3D-point,opennerf,OpenNeRF T1
+tab:gs3d,20,OpenScene (Ens.),Replica,15.9,%,3D-point mIoU,Replica,NeRF 3D-point mIoU,3D-point,openscene,OpenNeRF T1
+tab:gs3d,20,LERF,Replica,10.5,%,3D-point mIoU,Replica,NeRF 3D-point mIoU,3D-point,lerf,OpenNeRF T1
+tab:gs3d,20,"OpenVoxel (B4, vox)",SNv2-19,31.6‡,%,3D-point mIoU,ScanNetv2 (19 cls),3D-point mIoU on OpenVoxel's own point sampling (not GT points),3D-point,openvoxel,OpenVoxel T6
+tab:gs3d,20,OpenGaussian (B3),SNv2-19,24.7,%,3D-point mIoU,ScanNetv2 (19 cls),3DGS 3D-point mIoU on GT points,3D-point,opengaussian,OpenGaussian T1
+tab:gs3d,20,LEGaussians (B3),SNv2-19,3.8,%,3D-point mIoU,ScanNetv2 (19 cls),3DGS 3D-point mIoU on GT points,3D-point,legaussians,OpenGaussian T1
+tab:gs3d,20,LangSplat (B3),SNv2-19,3.8,%,3D-point mIoU,ScanNetv2 (19 cls),3DGS 3D-point mIoU on GT points,3D-point,langsplat,OpenGaussian T1
+tab:scenesplatbench,22,LangSplat (B3),Min/sc,621,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,langsplat,SceneSplat++ T1
+tab:scenesplatbench,22,LangSplat (B3),SN20 (3D),1.53,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,langsplat,SceneSplat++ T3
+tab:scenesplatbench,22,LangSplat (B3),SN20 (2D),1.93,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,langsplat,SceneSplat++ T5
+tab:scenesplatbench,22,LangSplat (B3),SN200 (3D),0.57,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,langsplat,SceneSplat++ T3
+tab:scenesplatbench,22,LangSplat (B3),SN++ (3D),1.31,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,langsplat,SceneSplat++ T4
+tab:scenesplatbench,22,LangSplat (B3),MP3D (3D),2.19,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,langsplat,SceneSplat++ T4
+tab:scenesplatbench,22,LangSplat (B3),HoliCity (3D),9.18,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,langsplat,SceneSplat++ T6
+tab:scenesplatbench,22,OpenGaussian (B3),Min/sc,297,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,opengaussian,SceneSplat++ T1
+tab:scenesplatbench,22,OpenGaussian (B3),SN20 (3D),11.86,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,opengaussian,SceneSplat++ T3
+tab:scenesplatbench,22,OpenGaussian (B3),SN20 (2D),19.58,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,opengaussian,SceneSplat++ T5
+tab:scenesplatbench,22,OpenGaussian (B3),SN200 (3D),5.45,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,opengaussian,SceneSplat++ T3
+tab:scenesplatbench,22,OpenGaussian (B3),SN++ (3D),6.95,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,opengaussian,SceneSplat++ T4
+tab:scenesplatbench,22,OpenGaussian (B3),MP3D (3D),13.87,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,opengaussian,SceneSplat++ T4
+tab:scenesplatbench,22,OpenGaussian (B3),HoliCity (3D),18.53,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,opengaussian,SceneSplat++ T6
+tab:scenesplatbench,22,Feature-3DGS (B3),Min/sc,235,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,feature3dgs,SceneSplat++ T1
+tab:scenesplatbench,22,Feature-3DGS (B3),SN20 (3D),17.11,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,feature3dgs,SceneSplat++ T3
+tab:scenesplatbench,22,Feature-3DGS (B3),SN20 (2D),50.54,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,feature3dgs,SceneSplat++ T5
+tab:scenesplatbench,22,Feature-3DGS (B3),SN200 (3D),5.41,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,feature3dgs,SceneSplat++ T3
+tab:scenesplatbench,22,Feature-3DGS (B3),SN++ (3D),7.98,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,feature3dgs,SceneSplat++ T4
+tab:scenesplatbench,22,Feature-3DGS (B3),MP3D (3D),30.43,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,feature3dgs,SceneSplat++ T4
+tab:scenesplatbench,22,Feature-3DGS (B3),HoliCity (3D),24.79,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,feature3dgs,SceneSplat++ T6
+tab:scenesplatbench,22,FMGS (B3),Min/sc,76,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,fmgs,SceneSplat++ T1
+tab:scenesplatbench,22,FMGS (B3),SN20 (3D),9.16 (11.69),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,fmgs,SceneSplat++ T3
+tab:scenesplatbench,22,FMGS (B3),SN20 (2D),14.13,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,fmgs,SceneSplat++ T5
+tab:scenesplatbench,22,FMGS (B3),SN200 (3D),6.41 (5.79),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,fmgs,SceneSplat++ T3
+tab:scenesplatbench,22,FMGS (B3),SN++ (3D),9.84 (10.04),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,fmgs,SceneSplat++ T4
+tab:scenesplatbench,22,FMGS (B3),MP3D (3D),21.05,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,fmgs,SceneSplat++ T4
+tab:scenesplatbench,22,FMGS (B3),HoliCity (3D),17.74,%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,fmgs,SceneSplat++ T6
+tab:scenesplatbench,22,GOI (B3),Min/sc,252,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,goi,SceneSplat++ T1
+tab:scenesplatbench,22,GOI (B3),SN20 (3D),22.95 (21.15),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,goi,SceneSplat++ T3
+tab:scenesplatbench,22,GOI (B3),SN20 (2D),28.66,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,goi,SceneSplat++ T5
+tab:scenesplatbench,22,GOI (B3),SN200 (3D),11.93 (10.01),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,goi,SceneSplat++ T3
+tab:scenesplatbench,22,GOI (B3),SN++ (3D),15.93 (16.31),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,goi,SceneSplat++ T4
+tab:scenesplatbench,22,GOI (B3),MP3D (3D),16.31 (16.52),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,goi,SceneSplat++ T4
+tab:scenesplatbench,22,GOI (B3),HoliCity (3D),11.26 (15.87),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,goi,SceneSplat++ T6
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),Min/sc,4.0,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,,SceneSplat++ T1
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),SN20 (3D),41.84 (35.73),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,,SceneSplat++ T3
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),SN20 (2D),45.33,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,,SceneSplat++ T5
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),SN200 (3D),16.38 (6.01),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,,SceneSplat++ T3
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),SN++ (3D),9.25 (9.00),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,,SceneSplat++ T4
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),MP3D (3D),30.83 (27.62),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,,SceneSplat++ T4
+tab:scenesplatbench,22,Grad.-Wtd. 3DGS* (B3 reg.),HoliCity (3D),24.84 (27.62§),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,,SceneSplat++ T6
+tab:scenesplatbench,22,LUDVIG (B3 reg.),Min/sc,5.6,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,ludvig,SceneSplat++ T1
+tab:scenesplatbench,22,LUDVIG (B3 reg.),SN20 (3D),14.06 (13.37),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,ludvig,SceneSplat++ T3
+tab:scenesplatbench,22,LUDVIG (B3 reg.),SN20 (2D),16.73,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,ludvig,SceneSplat++ T5
+tab:scenesplatbench,22,LUDVIG (B3 reg.),SN200 (3D),8.87 (6.02),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,ludvig,SceneSplat++ T3
+tab:scenesplatbench,22,LUDVIG (B3 reg.),SN++ (3D),9.95 (10.99),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,ludvig,SceneSplat++ T4
+tab:scenesplatbench,22,LUDVIG (B3 reg.),MP3D (3D),23.48 (19.60),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,ludvig,SceneSplat++ T4
+tab:scenesplatbench,22,LUDVIG (B3 reg.),HoliCity (3D),15.93 (18.43),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,ludvig,SceneSplat++ T6
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),Min/sc,3.2,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,occamlgs,SceneSplat++ T1
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),SN20 (3D),35.59 (23.08),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,occamlgs,SceneSplat++ T3
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),SN20 (2D),29.37,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,occamlgs,SceneSplat++ T5
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),SN200 (3D),19.36 (12.04),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,occamlgs,SceneSplat++ T3
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),SN++ (3D),15.80 (15.02),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,occamlgs,SceneSplat++ T4
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),MP3D (3D),18.03 (17.25),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,occamlgs,SceneSplat++ T4
+tab:scenesplatbench,22,Occam's LGS (B3 reg.),HoliCity (3D),22.55 (22.34),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,occamlgs,SceneSplat++ T6
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",Min/sc,0.24,min/scene,Per-scene runtime,ScanNet20 (SceneSplat-Bench),Runtime audit,ZS-3DGS,scenesplat,SceneSplat++ T1
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",SN20 (3D),29.68 (35.40),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet20,Native 3DGS 25-NN read-out,ZS-3DGS,scenesplat,SceneSplat++ T3
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",SN20 (2D),44.58,%,Rendered 2D all-class mIoU (10 sc.),ScanNet20,2D render audit,ZS-3DGS,scenesplat,SceneSplat++ T5
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",SN200 (3D),13.87 (16.48),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet200,Native 3DGS 25-NN read-out,ZS-3DGS,scenesplat,SceneSplat++ T3
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",SN++ (3D),22.63 (28.36),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),ScanNet++,Native 3DGS 25-NN read-out,ZS-3DGS,scenesplat,SceneSplat++ T4
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",MP3D (3D),27.32 (33.84),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),Matterport3D,Native 3DGS 25-NN read-out,ZS-3DGS,scenesplat,SceneSplat++ T4
+tab:scenesplatbench,22,"SceneSplat (B1, 3DGS)",HoliCity (3D),30.81 (28.80),%,3D 25-NN foreground f-mIoU (10 sc. mini-val; full val in parentheses),HoliCity,Native 3DGS 25-NN read-out,ZS-3DGS,scenesplat,SceneSplat++ T6
+tab:confound_effects,9,1a. Proposer: 2D-lifted -> sup. 3D (in-dom.),Pairs,5,count,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T2, Details Matter T1–T2"
+tab:confound_effects,9,1a. Proposer: 2D-lifted -> sup. 3D (in-dom.),Med. Δ,+2.7,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T2, Details Matter T1–T2"
+tab:confound_effects,9,1a. Proposer: 2D-lifted -> sup. 3D (in-dom.),Range Δ,+0.4 to +3.6,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T2, Details Matter T1–T2"
+tab:confound_effects,9,1a. Proposer: 2D-lifted -> sup. 3D (in-dom.),Med. ratio,1.13x,ratio,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T2, Details Matter T1–T2"
+tab:confound_effects,9,1b. Proposer: 2D-lifted -> sup. 3D (OOD Replica),Pairs,2,count,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T4, Details Matter T3"
+tab:confound_effects,9,1b. Proposer: 2D-lifted -> sup. 3D (OOD Replica),Med. Δ,-3.0,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T4, Details Matter T3"
+tab:confound_effects,9,1b. Proposer: 2D-lifted -> sup. 3D (OOD Replica),Range Δ,-3.2 to -2.7,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T4, Details Matter T3"
+tab:confound_effects,9,1b. Proposer: 2D-lifted -> sup. 3D (OOD Replica),Med. ratio,0.85x,ratio,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"Open3DIS T4, Details Matter T3"
+tab:confound_effects,9,1c. Proposer: label-free 3D -> sup. 3D (in-dom.),Pairs,4,count,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Mosaic3D T2 (Segment3D vs. Mask3D)
+tab:confound_effects,9,1c. Proposer: label-free 3D -> sup. 3D (in-dom.),Med. Δ,+4.5,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Mosaic3D T2 (Segment3D vs. Mask3D)
+tab:confound_effects,9,1c. Proposer: label-free 3D -> sup. 3D (in-dom.),Range Δ,+1.6 to +9.1,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Mosaic3D T2 (Segment3D vs. Mask3D)
+tab:confound_effects,9,1c. Proposer: label-free 3D -> sup. 3D (in-dom.),Med. ratio,4.29x,ratio,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Mosaic3D T2 (Segment3D vs. Mask3D)
+tab:confound_effects,9,2. Predicted -> oracle GT masks (P-sup->P-oracle),Pairs,7,count,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenMask3D T1/T5, O-YOLO3D T1–T3, T5"
+tab:confound_effects,9,2. Predicted -> oracle GT masks (P-sup->P-oracle),Med. Δ,+13.7,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenMask3D T1/T5, O-YOLO3D T1–T3, T5"
+tab:confound_effects,9,2. Predicted -> oracle GT masks (P-sup->P-oracle),Range Δ,+5.8 to +22.5,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenMask3D T1/T5, O-YOLO3D T1–T3, T5"
+tab:confound_effects,9,2. Predicted -> oracle GT masks (P-sup->P-oracle),Med. ratio,1.95x,ratio,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenMask3D T1/T5, O-YOLO3D T1–T3, T5"
+tab:confound_effects,9,3. Class-agnostic -> OV semantic AP,Pairs,16,count,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"MaskClust. T1–T2, SAI3D T4, O3DIS T2/T16, OSplat3D T3–T4"
+tab:confound_effects,9,3. Class-agnostic -> OV semantic AP,Med. Δ,-7.8,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"MaskClust. T1–T2, SAI3D T4, O3DIS T2/T16, OSplat3D T3–T4"
+tab:confound_effects,9,3. Class-agnostic -> OV semantic AP,Range Δ,-24.6 to +2.0,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"MaskClust. T1–T2, SAI3D T4, O3DIS T2/T16, OSplat3D T3–T4"
+tab:confound_effects,9,3. Class-agnostic -> OV semantic AP,Med. ratio,0.57x,ratio,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"MaskClust. T1–T2, SAI3D T4, O3DIS T2/T16, OSplat3D T3–T4"
+tab:confound_effects,9,4a. Standard mIoU -> freq.-wtd. F-mIoU,Pairs,12,count,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,HOV-SG T-I (2 backbones; Replica & ScanNet)
+tab:confound_effects,9,4a. Standard mIoU -> freq.-wtd. F-mIoU,Med. Δ,+6.5,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,HOV-SG T-I (2 backbones; Replica & ScanNet)
+tab:confound_effects,9,4a. Standard mIoU -> freq.-wtd. F-mIoU,Range Δ,+1.0 to +15.5,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,HOV-SG T-I (2 backbones; Replica & ScanNet)
+tab:confound_effects,9,4a. Standard mIoU -> freq.-wtd. F-mIoU,Med. ratio,1.37x,ratio,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,HOV-SG T-I (2 backbones; Replica & ScanNet)
+tab:confound_effects,9,4b. All-class -> foreground f-mIoU†,Pairs,1,count,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenScene T4, RegionPLC T4‡"
+tab:confound_effects,9,4b. All-class -> foreground f-mIoU†,Med. Δ,+8.0,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenScene T4, RegionPLC T4‡"
+tab:confound_effects,9,4b. All-class -> foreground f-mIoU†,Range Δ,+8.0,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenScene T4, RegionPLC T4‡"
+tab:confound_effects,9,4b. All-class -> foreground f-mIoU†,Med. ratio,1.16x,ratio,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenScene T4, RegionPLC T4‡"
+tab:confound_effects,9,"5. Rendered-2D -> 3D obj.-sel. (LERF-OVS, 3 scenes)",Pairs,2,count,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenVoxel T2, OpenGaussian T1‡"
+tab:confound_effects,9,"5. Rendered-2D -> 3D obj.-sel. (LERF-OVS, 3 scenes)",Med. Δ,-37.6,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenVoxel T2, OpenGaussian T1‡"
+tab:confound_effects,9,"5. Rendered-2D -> 3D obj.-sel. (LERF-OVS, 3 scenes)",Range Δ,-43.9 to -31.3,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenVoxel T2, OpenGaussian T1‡"
+tab:confound_effects,9,"5. Rendered-2D -> 3D obj.-sel. (LERF-OVS, 3 scenes)",Med. ratio,0.27x,ratio,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,"OpenVoxel T2, OpenGaussian T1‡"
+tab:confound_effects,9,6. Top-1 -> Top-K class assignment,Pairs,7,count,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Details Matter T1 (SN200) & T3 (Replica)
+tab:confound_effects,9,6. Top-1 -> Top-K class assignment,Med. Δ,+3.1,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Details Matter T1 (SN200) & T3 (Replica)
+tab:confound_effects,9,6. Top-1 -> Top-K class assignment,Range Δ,-3.1 to +6.9,AP (%),AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Details Matter T1 (SN200) & T3 (Replica)
+tab:confound_effects,9,6. Top-1 -> Top-K class assignment,Med. ratio,1.14x,ratio,AP (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Details Matter T1 (SN200) & T3 (Replica)
+tab:confound_effects,9,7. Eval. views in training (leakage),Pairs,0,count,mIoU (%),multi-dataset (see confound_pairs.csv),Confounds 1-7 (within-method pairs),paired-audit,,Flagged in Lee et al. fn. 3 (no same-GT pair)
+tab:confound_effects,9,4+5 joint: rendered-2D all-class -> 3D 25-NN fg. (SN20),Pairs,9,count,2D->3D mIoU,multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,SceneSplat++ T3 & T5 (10-scene mini-val)
+tab:confound_effects,9,4+5 joint: rendered-2D all-class -> 3D 25-NN fg. (SN20),Med. Δ,-5.0,2D->3D mIoU,2D->3D mIoU,multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,SceneSplat++ T3 & T5 (10-scene mini-val)
+tab:confound_effects,9,4+5 joint: rendered-2D all-class -> 3D 25-NN fg. (SN20),Range Δ,-33.4 to +6.2,2D->3D mIoU,2D->3D mIoU,multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,SceneSplat++ T3 & T5 (10-scene mini-val)
+tab:confound_effects,9,4+5 joint: rendered-2D all-class -> 3D 25-NN fg. (SN20),Med. ratio,0.79x,ratio,2D->3D mIoU,multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,SceneSplat++ T3 & T5 (10-scene mini-val)
+tab:confound_effects,9,Point sampling: raw -> uniform (SN++),Pairs,1,count,CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,MaskClustering Sec. 4.2 (Mask3D)
+tab:confound_effects,9,Point sampling: raw -> uniform (SN++),Med. Δ,+9.2,CA AP (%),CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,MaskClustering Sec. 4.2 (Mask3D)
+tab:confound_effects,9,Point sampling: raw -> uniform (SN++),Range Δ,+9.2,CA AP (%),CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,MaskClustering Sec. 4.2 (Mask3D)
+tab:confound_effects,9,Point sampling: raw -> uniform (SN++),Med. ratio,1.68x,ratio,CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,MaskClustering Sec. 4.2 (Mask3D)
+tab:confound_effects,9,"3D post-proc. (graph + DBSCAN, SN++)",Pairs,5,count,CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,"Segment3D T1 (arXiv v1), OpenSplat3D T3"
+tab:confound_effects,9,"3D post-proc. (graph + DBSCAN, SN++)",Med. Δ,+5.6,CA AP (%),CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,"Segment3D T1 (arXiv v1), OpenSplat3D T3"
+tab:confound_effects,9,"3D post-proc. (graph + DBSCAN, SN++)",Range Δ,+4.5 to +7.2,CA AP (%),CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,"Segment3D T1 (arXiv v1), OpenSplat3D T3"
+tab:confound_effects,9,"3D post-proc. (graph + DBSCAN, SN++)",Med. ratio,1.64x,ratio,CA AP (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,"Segment3D T1 (arXiv v1), OpenSplat3D T3"
+tab:confound_effects,9,"2D mask post-proc. (conv. filter, LERF)",Pairs,1,count,mIoU (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,Lee et al. T12 (LangSplat)
+tab:confound_effects,9,"2D mask post-proc. (conv. filter, LERF)",Med. Δ,+5.5,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,Lee et al. T12 (LangSplat)
+tab:confound_effects,9,"2D mask post-proc. (conv. filter, LERF)",Range Δ,+5.5,mIoU (%),mIoU (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,Lee et al. T12 (LangSplat)
+tab:confound_effects,9,"2D mask post-proc. (conv. filter, LERF)",Med. ratio,1.17x,ratio,mIoU (%),multi-dataset (see confound_pairs.csv),Joint row and auxiliary factors,paired-audit,,Lee et al. T12 (LangSplat)
+tab:confound_effects,9,Reporting source and paper version,documented pair,OpenScene-3D ScanNet20 f-mIoU† 57.8 (RegionPLC T4) vs. 57.5 (Mosaic3D T1),native,"same method / nominal protocol, different reporting paper",per item,"Reporting source and paper version (documented, not pooled)",reporting-source,,as named in the item
+tab:confound_effects,9,Reporting source and paper version,documented pair,RegionPLC 59.6 (own T4) vs. 55.6 (Mosaic3D T1 reproduction),native,"same method / nominal protocol, different reporting paper",per item,"Reporting source and paper version (documented, not pooled)",reporting-source,,as named in the item
+tab:confound_effects,9,Reporting source and paper version,documented pair,OVIR-3D ScanNet200 AP 13.0 (Open3DIS T2) vs. 9.3 (MaskClustering T2),native,"same method / nominal protocol, different reporting paper",per item,"Reporting source and paper version (documented, not pooled)",reporting-source,,as named in the item
+tab:confound_effects,9,Reporting source and paper version,documented pair,OpenScene Matterport3D K=160 mAcc 23.1 (OpenScene T3) vs. 14.5 (DMA T4),native,"same method / nominal protocol, different reporting paper",per item,"Reporting source and paper version (documented, not pooled)",reporting-source,,as named in the item
+tab:confound_effects,9,Reporting source and paper version,documented pair,"ConceptGraphs Replica F-mIoU 35.95 (own T2) vs. 23 (HOV-SG T-I, ViT-H)",native,"same method / nominal protocol, different reporting paper",per item,"Reporting source and paper version (documented, not pooled)",reporting-source,,as named in the item
+tab:confound_effects,9,Reporting source and paper version,documented pair,"Segment3D ScanNet++ class-agnostic AP with post-processing 19.0 (arXiv v1 T1) vs. 20.2 (OpenSplat3D T3, used in this table and Table 15)",native,"same method / nominal protocol, different reporting paper",per item,"Reporting source and paper version (documented, not pooled)",reporting-source,,as named in the item
+tab:b4cross,23,B4 (train-free PC): OV-SAM3D,Reported headline metric,9.0 AP (SN200); 8.9 AP / 29.1 AP_25 (nuSc.),native-per-task,headline-per-task,ScanNet200 / nuScenes,Native task protocol (B4 (train-free PC)),B4 (train-free PC),ovsam3d,OV-SAM3D main benchmark table
+tab:b4cross,23,B4 (MLLM 3DGS): REALM,Reported headline metric,93.7 mIoU (3D-OVS); 82.3 mIoU (REALM3D),native-per-task,headline-per-task,3D-OVS / REALM3D,Native task protocol (B4 (MLLM 3DGS)),B4 (MLLM 3DGS),realm,REALM main benchmark table
+tab:b4cross,23,B4 (caption-retrieve): OpenVoxel,Reported headline metric,42.4 mIoU (vs. ReferSplat 29.2),native-per-task,headline-per-task,Ref-LERF RES,Native task protocol (B4 (caption-retrieve)),B4 (caption-retrieve),openvoxel,OpenVoxel main benchmark table
+tab:b4cross,23,3D Scene Graphs: ConceptGraphs,Reported headline metric,36.0 F-mIoU; Negation R@1 0.80 LLM vs. 0.26 CLIP (n=5 queries),native-per-task,headline-per-task,Replica / Negation,Native task protocol (3D Scene Graphs),3D Scene Graphs,conceptgraphs,ConceptGraphs main benchmark table
+tab:b4cross,23,3D Scene Graphs: Open3DSG,Reported headline metric,0.57/0.68 Obj R@5/10; 0.63/0.70 Pred R@3/5,native-per-task,headline-per-task,3DSSG (zero-shot),Native task protocol (3D Scene Graphs),3D Scene Graphs,open3dsg,Open3DSG main benchmark table
+tab:b4cross,23,3D Scene Graphs: HOV-SG,Reported headline metric,84.9% AUC_top-k; 28.0% SR10; -75.4% map,native-per-task,headline-per-task,HM3DSem / Retrieval,Native task protocol (3D Scene Graphs),3D Scene Graphs,hovsg,HOV-SG main benchmark table
+tab:b4cross,23,OV Parts / Materials: Search3D,Reported headline metric,7.9 / 17.0 OV part AP (vs. 3.3 / 5.2 OM3D),native-per-task,headline-per-task,MultiScan / ScanNet++,Native task protocol (OV Parts / Materials),OV Parts / Materials,search3d,Search3D main benchmark table
+tab:b4cross,23,City-Scale Urban: OpenUrban3D,Reported headline metric,"39.6 / 75.4 AF mIoU (vs. 12.6 / 41.1 OpenScene, 2.5 / 8.1 RegionPLC, 1.7 / 4.3 PLA)",native-per-task,headline-per-task,SensatUrban / SUM,Native task protocol (City-Scale Urban),City-Scale Urban,openurban3d,OpenUrban3D main benchmark table
+tab:b4cross,23,"City-Scale (text-only, adjacent): CitySeg",Reported headline metric,65.1 mIoU / 89.7 OA (vs. 42.6 / 53.7 PTv3+PPT); no 2D bridge,native-per-task,headline-per-task,UrbanBIS (zero-shot),"Native task protocol (City-Scale (text-only, adjacent))","City-Scale (text-only, adjacent)",cityseg,CitySeg main benchmark table
+tab:fusion_evidence,5,Crop-avg. views top-k (B2; feat.),Reported values,k=1/5/10: 13.6 / 15.4 / 15.4 (tail 12.8 / 14.9 / 15.8),native-per-row,ablation-or-pair,ScanNet200 P-sup Top-1 AP,(a) Number of views or primitives aggregated,controlled-ablation,,OpenMask3D T6
+tab:fusion_evidence,5,Voted views top-k (B2; dec.),Reported values,k=1/10/20/30/40: 16.3 / 22.8 / 24.3 / 24.6 / 24.7,native-per-row,ablation-or-pair,ScanNet200 P-sup Top-K AP,(a) Number of views or primitives aggregated,controlled-ablation,,"Open-YOLO3D T4, LG"
+tab:fusion_evidence,5,Top-λ views vs. all (B2; feat.),Reported values,Top-1/5/10/20/All: 21.2 / 23.7 / 22.6 / 22.5 / 22.5,native-per-row,ablation-or-pair,ScanNet200 P-sup Top-K AP,(a) Number of views or primitives aggregated,controlled-ablation,,Open3DIS T13
+tab:fusion_evidence,5,Rendered views (B2; dec.),Reported values,4 / 8 / 16 views: 18.3 / 22.7 / 24.8,native-per-row,ablation-or-pair,ScanNetv2 AP_50,(a) Number of views or primitives aggregated,controlled-ablation,,OpenIns3D T9
+tab:fusion_evidence,5,Gaussians per pixel (B3; feat.),Reported values,Top-20 vs. Top-40: 28.0 vs. 29.6; 38.2 vs. 38.2; 47.2 vs. 50.2; loc. 25.0 vs. 25.4. Top-10/20/40 on LERF-OVS: 43.29 / 43.26 / 43.58,native-per-row,ablation-or-pair,"ScanNet 3D-pt mIoU, 19 / 15 / 10 cls; 19-cls localization; LERF-OVS 3D-sel.",(a) Number of views or primitives aggregated,controlled-ablation,,Dr.Splat T2b; T2a; T1
+tab:fusion_evidence,5,Global views for MLLM vote (B4; dec.),Reported values,w/o K-means 0.38 / rand. 0.59 / K-means+rand. 0.76 / K-means+Top-K-ID 0.95,native-per-row,ablation-or-pair,"LERF Figurines mIoU, one scene",(b) View selection,controlled-ablation,,"REALM T3b,e"
+tab:fusion_evidence,5,Largest view vs. mean vs. K-Means (B2; feat.),Reported values,0.380 / 0.428 / 0.429 (K=16) / 0.443 (K=64),native-per-row,ablation-or-pair,ScanNet200 P-TF retrieval mAP_50,(c) Cross-view operator and conflict handling,controlled-ablation,,OVIR-3D T5
+tab:fusion_evidence,5,Conflict filtering + iterative consensus (B2; data/dec.),Reported values,10.0 / +filter 11.0 / +iter. 11.7 / both 12.0,native-per-row,ablation-or-pair,ScanNet200 P-TF AP,(c) Cross-view operator and conflict handling,controlled-ablation,,MaskClustering T3–T4
+tab:fusion_evidence,5,Mask-merging strategy and order (B2; data),Reported values,Hung.-seq. 13.2 / Hung.-hier. 16.1 / Aggl.-seq. 16.9 / Aggl.-hier. 18.2,native-per-row,ablation-or-pair,"ScanNet200 AP, 2D-lifted proposals",(c) Cross-view operator and conflict handling,controlled-ablation,,Open3DIS T8
+tab:fusion_evidence,5,Attention vs. mean pooling (B3; feat.),Reported values,40.71 -> 41.59; with combined feat. 41.98 -> 42.62,native-per-row,ablation-or-pair,LERF-OVS 3D-sel. mIoU,(c) Cross-view operator and conflict handling,controlled-ablation,,OpenInsGaussian T4
+tab:fusion_evidence,5,2D–3D association rule (B3; data/feat.),Reported values,mask IoU 35.28 / feat. dist. 34.01 / joint 38.29,native-per-row,ablation-or-pair,ScanNet 10-cls 3D-pt mIoU,(c) Cross-view operator and conflict handling,controlled-ablation,,OpenGaussian T4
+tab:fusion_evidence,5,Uncertainty weight u_G (B3; feat.),Reported values,with vs. without: 0.578 vs. 0.576; 0.815 vs. 0.773,native-per-row,ablation-or-pair,LERF rendered mIoU / mAP,(c) Cross-view operator and conflict handling,controlled-ablation,,LEGaussians T2
+tab:fusion_evidence,5,2D+3D proposal union (B2; dec.),Reported values,3D-only 18.6 / 2D-only 18.2 / union 23.7 (tail 13.3 / 19.2 / 21.8),native-per-row,ablation-or-pair,ScanNet200 P-sup Top-K AP,"(d) Stream combination, carrier, and feature granularity",controlled-ablation,,Open3DIS T2
+tab:fusion_evidence,5,2D fusion vs. 3D distill. vs. 2D/3D ens. (B1; feat./dec.),Reported values,SN OpenSeg 41.4 / 46.0 / 47.5; LSeg 50.0 / 52.9 / 54.2. MP3D OpenSeg 32.4 / 41.3 / 42.6; LSeg 32.3 / 41.9 / 43.4,native-per-row,ablation-or-pair,ScanNet / MP3D all-class mIoU,"(d) Stream combination, carrier, and feature granularity",controlled-ablation,,OpenScene T4
+tab:fusion_evidence,5,"Same three OpenScene modes, instance task (B1; feat./dec.)",Reported values,2D fusion 17.5 / distill. 3.3 / ens. 5.6 (tail 13.3 / 1.7 / 5.7); 11.7 / 4.8 / 5.3; 8.5 / 4.1 / 4.6. Replica 10.9 / 8.2 / 8.2,native-per-row,ablation-or-pair,ScanNet200 AP; Replica AP,"(d) Stream combination, carrier, and feature granularity",controlled-ablation,,"Open3DIS T6; OpenMask3D T1, T3 with SN20-trained masks; OpenMask3D T2"
+tab:fusion_evidence,5,Mask-wise vs. point-wise features (B2; feat.),Reported values,22.2 vs. 23.7,native-per-row,ablation-or-pair,"ScanNet200 AP, Open3DIS proposals","(d) Stream combination, carrier, and feature granularity",controlled-ablation,,Open3DIS T6
+tab:fusion_evidence,5,Embedding cosine vs. LLM retrieval (B2 vs. B4; feat./dec.),Reported values,Descriptive 0.59 vs. 0.61; affordance 0.43 vs. 0.57; negation 0.26 vs. 0.80 (source lists 20 / 5 / 5 queries),native-per-row,ablation-or-pair,"Replica R@1, same scene graph",(e) Query-time decision operator,controlled-ablation,,ConceptGraphs T-III
+tab:fusion_evidence,5,Adding text to point–pixel alignment (B1),Reported values,OpenScene ens. 42.1 vs. DMA 3D-only 45.1; DMA with FC-CLIP 47.4,native-per-row,ablation-or-pair,"nuScenes zero-shot mIoU, same OpenSeg teacher",Cross-method pairs under a shared protocol (not controlled ablations),cross-method-pair,,DMA T2
+tab:fusion_evidence,5,"Feature averaging vs. label voting, same Mask3D proposals (B2)",Reported values,P-sup: OpenMask3D 15.4 vs. Open-YOLO3D 21.9 (tail 14.9 vs. 18.5); P-oracle: 29.1 vs. 39.6,native-per-row,ablation-or-pair,ScanNet200 P-sup Top-1; P-oracle oracle,Cross-method pairs under a shared protocol (not controlled ablations),cross-method-pair,,Details Matter T1; Open-YOLO3D T5
+tab:fusion_evidence,5,Post-compositing nonlinear decode vs. per-primitive features (B3),Reported values,"Same three scenes: LangSplat 9.8 vs. 53.7; LEGaussians 17.7 vs. 49.0. Four-scene 3D-sel.: OpenGaussian 38.4, OpenSplat3D 59.7. SNv2-19: 3.8/3.8 vs. 24.7",native-per-row,ablation-or-pair,LERF-OVS 3D-sel. vs. 2D-rend.; SNv2-19,Cross-method pairs under a shared protocol (not controlled ablations),cross-method-pair,,Table 21; Table 20

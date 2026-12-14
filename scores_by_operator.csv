@@ -1,0 +1,22 @@
+protocol,rule,method,method_key,bucket,fusion_level,operator,conflict_handling,dasarathy_mode,value,table_label,table_number,source_paper_table
+ScanNet200 P-sup (T1) AP,T1,OpenMask3D (M3D),openmask3d,B2,feature,mean,visibility-weight,FEI-FEO,15.4,tab:sn200s1,10,OpenMask3D T1
+ScanNet200 P-sup (T1) AP,T1,Open-YOLO3D (M3D),openyolo3d,B2,decision,vote,vote,DEI-DEO,21.9,tab:sn200s1,10,Details Matter T1
+ScanNet200 P-sup (T1) AP,T1,OpenIns3D (MPM),openins3d,B2,decision,vote,vote,DEI-DEO,8.8,tab:sn200s1,10,OpenIns3D T11
+ScanNet200 P-sup (T1) AP,T1,OpenScene 2D fus. (M3D),openscene,B1,feature,contrastive/codebook,visibility-weight,FEI-FEO,11.7,tab:sn200s1,10,OpenMask3D T1
+ScanNet200 P-sup (TK) AP,TK,Open-YOLO3D (M3D),openyolo3d,B2,decision,vote,vote,DEI-DEO,24.7,tab:sn200s1,10,Open-YOLO3D T1
+ScanNet200 P-sup (TK) AP,TK,Open3DIS (ISB+2D),open3dis,B2,mixed,proposal-union,visibility-weight,FEI-FEO+DEI-DEO,23.7,tab:sn200s1,10,Open3DIS T2
+ScanNet200 P-sup (TK) AP,TK,Open3DIS (3D only),open3dis,B2,mixed,proposal-union,visibility-weight,FEI-FEO+DEI-DEO,18.6,tab:sn200s1,10,Open3DIS T2
+ScanNet200 P-sup (n.r.) AP,n.r.,OpenIns3D (MPM+RGB-D),openins3d,B2,decision,vote,vote,DEI-DEO,15.9,tab:sn200s1,10,OpenIns3D T11
+ScanNet200 P-sup (n.r.) AP,n.r.,Mosaic3D (M3D),mosaic3d,B1,feature,contrastive/codebook,none,FEI-FEO,11.8,tab:sn200s1,10,Mosaic3D T2
+ScanNet200 P-sup (n.r.) AP,n.r.,RegionPLC (M3D),regionplc,B1,feature,contrastive/codebook,other,FEI-FEO,6.3,tab:sn200s1,10,Mosaic3D T2
+ScanNet200 P-TF AP,,SAI3D (SAM+sp),sai3d,B2,mixed,graph-consensus,consensus-threshold,FEI-FEO+DEI-DEO,12.7,tab:sn200s2,11,SAI3D T3
+ScanNet200 P-TF AP,,MaskClustering (cons.),maskclustering,B2,mixed,graph-consensus,consensus-threshold,FEI-FEO+DEI-DEO,12.0,tab:sn200s2,11,MaskClustering T2
+ScanNet200 P-TF AP,,OVIR-3D (Detic->3D),ovir3d,B2,feature,mean,consensus-threshold,FEI-FEO,13.0,tab:sn200s2,11,Open3DIS T2 (adapted; 9.3 AP in MaskClustering T2)
+ScanNet200 P-TF AP,,SAM3D (SAM merge),sam3d,B2,data,graph-consensus,consensus-threshold,DEI-DEO,6.1,tab:sn200s2,11,Open3DIS T2; Open-YOLO3D T1
+ScanNet200 P-TF AP,TK,Open3DIS (2D only)§,open3dis,B2,mixed,proposal-union,visibility-weight,FEI-FEO+DEI-DEO,18.2,tab:sn200s2,11,Open3DIS T2
+LERF-OVS 2D-rend. mIoU,,OpenVoxel (B4),openvoxel,B4,decision,generative,MLLM-reasoning,DAI-FEO>FEI-DEO,66.2,tab:lerfovs,21,OpenVoxel T2
+LERF-OVS 2D-rend. mIoU,,CCL-LGS (B3),ccllgs,B3,feature,contrastive/codebook,consistency-loss,FEI-FEO,65.1,tab:lerfovs,21,OpenVoxel T2
+LERF-OVS 2D-rend. mIoU,,3DVLGS (B3),vlgs3d,B3,feature,render-loss-optimization,visibility-weight,FEI-FEO,64.3,tab:lerfovs,21,OpenVoxel T2
+LERF-OVS 2D-rend. mIoU,,GaussianGrp. (B3),gaussiangrouping,B3,feature,render-loss-optimization,consistency-loss,FEI-FEO,48.8,tab:lerfovs,21,OpenVoxel T2
+LERF-OVS 2D-rend. mIoU,,LEGaussians (B3),legaussians,B3,feature,render-loss-optimization,uncertainty,FEI-FEO,49.0,tab:lerfovs,21,OpenVoxel T2
+LERF-OVS 2D-rend. mIoU,,LangSplat (B3),langsplat,B3,feature,render-loss-optimization,other,FEI-FEO,53.7,tab:lerfovs,21,OpenVoxel T2

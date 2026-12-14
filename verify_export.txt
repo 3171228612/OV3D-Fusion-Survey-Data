@@ -1,0 +1,150 @@
+OV-3D companion archive - export verification (2026-12-13 19:25; manuscript build of 2026-12-13)
+Sources: s09_bench.tex (mtime 2026-12-11 05:08:11), s03_taxonomy.tex (mtime 2026-12-11 03:32:28), main_full.aux (mtime 2026-12-13 19:25:27)
+
+1. Row counts
+  [PASS] ov3d_methods rows = 184 - 184
+  [PASS] core / cross-cutting / adjacent = 110 / 49 / 25 - 110 / 49 / 25; by block {'B1': 34, 'B2': 28, 'B3': 39, 'B4': 9, 'Occ': 6, 'Func': 2, 'SG': 15, 'Gnd': 26, 'AdjDet': 22, 'AdjLab': 3}
+  [PASS] unique method keys
+  [PASS] fusion_attributes rows = 110 and keys == core keys of tab:methods
+  [PASS] fusion_attributes buckets match tab:methods block
+  [PASS] code share (s09: 79.3% release code) - 79.3%
+  [PASS] works from 2023-2026 = 181 (Fig. analytics; 3 precursors 2021-2022) - 181 (+3)
+  [PASS] POP-3D output = Occ/Gnd - Occ/Gnd
+  [PASS] OpenIns3D proposer labels in P-sup table use (MPM) - OpenIns3D (MPM); OpenIns3D (MPM+RGB-D)
+  [PASS] Open3DIS (2D only) appears only in the P-TF table - tab:sn200s2
+  [PASS] no residual S1/S2/S3 setting names in released CSVs
+  [PASS] confound_pairs = 56 within-method + 9 joint (4+5) + 7 auxiliary = 72 - 56 + 9 + 7 = 72; confounds covered = 6 of 7
+  [PASS] bibliography = 266 references - 266
+  [PASS] 6 fusion-methodology references present in bbl - dasarathy1997fusion, dempster1967upper, abdar2021uq, meng2020mlfusion, cui2022imagepc, han2023tmcdyn
+  ov3d_scores rows: 416 across 16 tables
+  scores_by_operator rows: 21
+  fusion_evidence_screening rows: 29
+
+  Per-table exported numeric cells (table number from main_full.aux):
+    Table  10 (tab:sn200s1           , p. 26):  72
+    Table  11 (tab:sn200s2           , p. 26):  15
+    Table  12 (tab:sn200s3           , p. 26):  20
+    Table  13 (tab:maskq             , p. 26):  15
+    Table  15 (tab:snpp              , p. 27):  40
+    Table  16 (tab:mp3d              , p. 27):  27
+    Table  14 (tab:s3dis             , p. 26):  10
+    Table  17 (tab:semindoor         , p. 27):  29
+    Table  18 (tab:basenovel         , p. 27):   6
+    Table  19 (tab:outdoor           , p. 28):   8
+    Table  21 (tab:lerfovs           , p. 28):  16
+    Table  20 (tab:gs3d              , p. 28):   7
+    Table  22 (tab:scenesplatbench   , p. 28):  63
+    Table   9 (tab:confound_effects  , p. 25):  59
+    Table  23 (tab:b4cross           , p. 29):   9
+    Table   5 (tab:fusion_evidence   , p. 12):  20
+  [PASS] every score row has source_paper_table - 0
+  [PASS] every score row has a table number from main_full.aux
+
+2. Every score in ov3d_scores appears in the current .tex
+  416/416 score values found verbatim in their table row of the current .tex (cleaned cell text) with every numeric token present in the raw LaTeX block
+
+3. Table 4 (tab:fusion_attr) Parts A-C recomputed from fusion_attributes_core110.csv (primary codes)
+  Part A (tex header: Feature | Mixed | Data | Decision | Train | Infer. | Per-sc. opt. | Per-sc. reg.)
+    [PASS] B1    tex=[34, 0, 0, 0, 34, 0, 0, 0] csv=[34, 0, 0, 0, 34, 0, 0, 0]
+    [PASS] B2    tex=[11, 10, 4, 3, 0, 28, 0, 0] csv=[11, 10, 4, 3, 0, 28, 0, 0]
+    [PASS] B3    tex=[39, 0, 0, 0, 0, 0, 35, 4] csv=[39, 0, 0, 0, 0, 0, 35, 4]
+    [PASS] B4    tex=[0, 0, 0, 9, 1, 8, 0, 0] csv=[0, 0, 0, 9, 1, 8, 0, 0]
+    [PASS] Total tex=[84, 10, 4, 12, 35, 36, 35, 4] csv=[84, 10, 4, 12, 35, 36, 35, 4]
+  Part B (tex header: Contr./cb. | Render opt. | Graph cons. | Learn. attn. | Wtd. mean | Gen. | Mean | Prop. union | Vote)
+    [PASS] B1    tex=[27, 0, 0, 7, 0, 0, 0, 0, 0] csv=[27, 0, 0, 7, 0, 0, 0, 0, 0]
+    [PASS] B2    tex=[0, 0, 11, 1, 4, 0, 6, 4, 2] csv=[0, 0, 11, 1, 4, 0, 6, 4, 2]
+    [PASS] B3    tex=[2, 32, 0, 1, 4, 0, 0, 0, 0] csv=[2, 32, 0, 1, 4, 0, 0, 0, 0]
+    [PASS] B4    tex=[0, 0, 0, 0, 0, 9, 0, 0, 0] csv=[0, 0, 0, 0, 0, 9, 0, 0, 0]
+    [PASS] Total tex=[29, 32, 11, 9, 8, 9, 6, 4, 2] csv=[29, 32, 11, 9, 8, 9, 6, 4, 2]
+  Part C (tex header: None | Visib. wt. | Cons. thr. | Vote | Consist. loss | Uncert. | Quant. | MLLM | Other)
+    [PASS] B1    tex=[16, 2, 0, 0, 10, 0, 0, 0, 6] csv=[16, 2, 0, 0, 10, 0, 0, 0, 6]
+    [PASS] B2    tex=[0, 7, 17, 2, 0, 0, 0, 0, 2] csv=[0, 7, 17, 2, 0, 0, 0, 0, 2]
+    [PASS] B3    tex=[5, 6, 2, 0, 19, 1, 2, 1, 3] csv=[5, 6, 2, 0, 19, 1, 2, 1, 3]
+    [PASS] B4    tex=[0, 0, 0, 0, 0, 0, 0, 9, 0] csv=[0, 0, 0, 0, 0, 0, 0, 9, 0]
+    [PASS] Total tex=[21, 15, 19, 2, 29, 1, 2, 10, 11] csv=[21, 15, 19, 2, 29, 1, 2, 10, 11]
+
+  New Part C (conflict handling after splitting uncertainty/quantization), primary codes:
+      Bucket (n) |         None |   Visib. wt. |   Cons. thr. |         Vote | Consist. loss |      Uncert. |   Quant./cb. |         MLLM |        Other
+         B1 (34) |           16 |            2 |            0 |            0 |           10 |            0 |            0 |            0 |            6
+         B2 (28) |            0 |            7 |           17 |            2 |            0 |            0 |            0 |            0 |            2
+         B3 (39) |            5 |            6 |            2 |            0 |           19 |            1 |            2 |            1 |            3
+          B4 (9) |            0 |            0 |            0 |            0 |            0 |            0 |            0 |            9 |            0
+     Total (110) |           21 |           15 |           19 |            2 |           29 |            1 |            2 |           10 |           11
+  LaTeX rows (10 columns, fits the existing lccccccccc spec):
+    Bucket ($n$) & None & Visib.\ wt. & Cons.\ thr. & Vote & Consist.\ loss & Uncert. & Quant./cb. & MLLM & Other \\
+    \textbf{B1} (34) & 16 & 2 & 0 & 0 & 10 & 0 & 0 & 0 & 6 \\
+    \textbf{B2} (28) & 0 & 7 & 17 & 2 & 0 & 0 & 0 & 0 & 2 \\
+    \textbf{B3} (39) & 5 & 6 & 2 & 0 & 19 & 1 & 2 & 1 & 3 \\
+    \textbf{B4} (9) & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 9 & 0 \\
+    \textbf{Total} (110) & \textbf{21} & \textbf{15} & \textbf{19} & \textbf{2} & \textbf{29} & \textbf{1} & \textbf{2} & \textbf{10} & \textbf{11} \\
+  Split applied (conflict_handling; identical relabel of the pass1/pass2 columns):
+    langsplatv2  uncertainty/quantization                 -> quantization/codebook
+    legaussians  uncertainty/quantization                 -> uncertainty
+    opengaussian consistency-loss;uncertainty/quantization -> consistency-loss;quantization/codebook
+    drsplat      visibility-weight;uncertainty/quantization -> visibility-weight;quantization/codebook
+    fastlgs      uncertainty/quantization                 -> quantization/codebook
+    ccllgs       consistency-loss;uncertainty/quantization -> consistency-loss;quantization/codebook
+
+  Inter-pass agreement on primary codes (Cohen's kappa; exact agreement of 110):
+    fusion_level                       before split 0.622 (94/110)   after split 0.622 (94/110)
+    timing                             before split 1.000 (110/110)   after split 1.000 (110/110)
+    operator                           before split 0.911 (102/110)   after split 0.911 (102/110)
+    conflict_handling                  before split 0.647 (78/110)   after split 0.648 (78/110)
+    dasarathy_mode (derived per pass)  before split 0.722 (98/110)   after split 0.722 (98/110)
+    fusion-level disagreements: 16 (15 in B2)
+  Dasarathy mode (derived column) by bucket:
+    B1    FEI-FEO 34, FEI-FEO+DEI-DEO 0, DEI-DEO 0, DAI-FEO>FEI-DEO 0
+    B2    FEI-FEO 11, FEI-FEO+DEI-DEO 10, DEI-DEO 7, DAI-FEO>FEI-DEO 0
+    B3    FEI-FEO 39, FEI-FEO+DEI-DEO 0, DEI-DEO 0, DAI-FEO>FEI-DEO 0
+    B4    FEI-FEO 0, FEI-FEO+DEI-DEO 0, DEI-DEO 0, DAI-FEO>FEI-DEO 9
+    Total FEI-FEO 84, FEI-FEO+DEI-DEO 10, DEI-DEO 7, DAI-FEO>FEI-DEO 9
+    by primary level: data -> DEI-DEO: 4; decision -> DAI-FEO>FEI-DEO: 9; decision -> DEI-DEO: 3; feature -> FEI-FEO: 84; mixed -> FEI-FEO+DEI-DEO: 10
+
+4. Confound medians per row of Table 9 (tab:confound_effects) recomputed from confound_pairs.csv
+  confound_id    n    med.Δ            range Δ med.ratio | tex row: n, med.Δ, range, ratio | result
+  1              5    +2.70    +0.40 to   +3.60     1.126 | 1a. Proposer: 2D-lifted -> sup. 3D (in: 5, +2.7, +0.4 to +3.6, 1.13x | PASS
+  1_ood          2    -2.95    -3.20 to   -2.70     0.849 | 1b. Proposer: 2D-lifted -> sup. 3D (OO: 2, -3.0, -3.2 to -2.7, 0.85x | PASS
+  2              7   +13.70    +5.80 to  +22.50     1.949 | 2. Predicted -> oracle GT masks (P-sup: 7, +13.7, +5.8 to +22.5, 1.95x | PASS
+  3             16    -7.80   -24.60 to   +2.00     0.575 | 3. Class-agnostic -> OV semantic AP   : 16, -7.8, -24.6 to +2.0, 0.57x | PASS
+  4a            12    +6.50    +1.00 to  +15.50     1.370 | 4a. Standard mIoU -> freq.-wtd. F-mIoU: 12, +6.5, +1.0 to +15.5, 1.37x | PASS
+  4b             1    +8.00    +8.00 to   +8.00     1.160 | 4b. All-class -> foreground f-mIoU†   : 1, +8.0, +8.0, 1.16x | PASS
+  5a             2   -37.60   -43.88 to  -31.32     0.272 | 5. Rendered-2D -> 3D obj.-sel. (LERF-O: 2, -37.6, -43.9 to -31.3, 0.27x | PASS
+  joint_4_5      9    -4.97   -33.43 to   +6.22     0.793 | 4+5 joint: rendered-2D all-class -> 3D: 9, -5.0, -33.4 to +6.2, 0.79x | PASS
+  6              7    +3.10    -3.10 to   +6.90     1.137 | 6. Top-1 -> Top-K class assignment    : 7, +3.1, -3.1 to +6.9, 1.14x | PASS
+  sampling       1    +9.20    +9.20 to   +9.20     1.676 | Point sampling: raw -> uniform (SN++) : 1, +9.2, +9.2, 1.68x | PASS
+  postproc_ca    5    +5.60    +4.50 to   +7.20     1.638 | 3D post-proc. (graph + DBSCAN, SN++)  : 5, +5.6, +4.5 to +7.2, 1.64x | PASS
+  postproc_2d    1    +5.52    +5.52 to   +5.52     1.172 | 2D mask post-proc. (conv. filter, LERF: 1, +5.5, +5.5, 1.17x | PASS
+  1c             4    +4.50    +1.60 to   +9.10     4.285 | 1c. Proposer: label-free 3D -> sup. 3D: 4, +4.5, +1.6 to +9.1, 4.29x | PASS
+  (tex row with 0 pairs, no CSV rows expected: 7. Eval. views in training (leakage))
+
+5. Fusion-evidence screening vs Table 5 (tab:fusion_evidence) in s03_taxonomy.tex
+  [PASS] Open3DIS Table 2: level tex=decision csv=decision; extra CSV detail not printed in Table 5 (info): ['18.9', '24.7', '27.8']
+  [PASS] OpenScene Table 4: level tex=feature/decision csv=feature/decision
+  [PASS] OVIR-3D Table 5: level tex=feature csv=feature
+  [PASS] Open-YOLO3D Table 4: level tex=decision csv=decision
+  [PASS] OpenMask3D Table 6: level tex=feature csv=feature
+  [PASS] Open3DIS Table 13: level tex=feature csv=feature
+  [PASS] MaskClustering Tables 3-4: level tex=data/decision csv=data/decision; extra CSV detail not printed in Table 5 (info): ['11.3', '11.9']
+  [PASS] OpenInsGaussian Table 4: level tex=feature csv=feature
+  [PASS] OpenGaussian Table 4: level tex=data/feature csv=data/feature
+  [PASS] REALM Table 3(b)(e): level tex=decision csv=decision; extra CSV detail not printed in Table 5 (info): ['0.81']
+  [PASS] ConceptGraphs Table III: level tex=feature/decision csv=feature vs decision
+  [PASS] excluded OpenMask3D Table 4: absent from Table 5 (2D crop extraction rather than cross-view fusion operator; kept in CSV)
+  [PASS] excluded Open-YOLO3D Table 3: absent from Table 5 (Confounded: simultaneously switches CLIP crop classifier to YOLO-World)
+  [PASS] OpenIns3D Table 9: level tex=decision csv=decision; extra CSV detail not printed in Table 5 (info): ['27.1', '28.7', '35.1', '37.5', '38.9']
+  [PASS] excluded SAI3D Table 5: absent from Table 5 (Proposal-generation ablation (class-agnostic); kept in CSV)
+  [PASS] LEGaussians Table 2: level tex=feature csv=feature; extra CSV detail not printed in Table 5 (info): ['0.580', '0.774']
+  [PASS] Dr.Splat Table 2: level tex=feature csv=feature
+  [PASS] excluded OpenVoxel Table 6: absent from Table 5 (evaluation read-out (transfer of voxel labels to GT points), not a fus)
+  [PASS] Open3DIS Table 8: level tex=data csv=data
+  [PASS] Open3DIS Table 6: level tex=feature/decision csv=feature/decision
+  [PASS] Open3DIS Table 6: level tex=feature csv=feature
+  [INFO] Open-YOLO3D Table 1: cited in Table 5 via its origin (OpenMask3D Table 1, p.7 (identical OpenS...)
+  [INFO] Dr.Splat Table 1: cited in Table 5 via its origin (merged into Table 5 Dr.Splat row; found ...)
+  [INFO] Dr.Splat Table 2a: cited in Table 5 via its origin (merged into Table 5 Dr.Splat row; found ...)
+  [PASS] OpenMask3D Table 2: level tex=feature/decision csv=feature/decision
+  [INFO] OpenMask3D Table 3: cited in Table 5 via its origin (merged into Table 5 OpenScene instance r...)
+  screening CSV: 29 rows = 22 included + 4 excluded + 3 cross-method; 15 screened works
+  Table 5 data rows in tex: 20 (incl. cross-method block)
+
+Summary: 19/19 checks PASS
